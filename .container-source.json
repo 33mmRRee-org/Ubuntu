@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "distribution": "Ubuntu",
+  "upstream": "https://git.launchpad.net/livecd-rootfs",
+  "ref": "ubuntu/resolute",
+  "revision": "4fdc9cdffeb294dce2802f996a7b37f440816048"
+}
