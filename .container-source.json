@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "distribution": "Ubuntu",
+  "upstream": "https://git.launchpad.net/livecd-rootfs",
+  "ref": "ubuntu/noble",
+  "revision": "1bff13d44c0fbda0292c0a2a41dee4d83b0db1c0"
+}
